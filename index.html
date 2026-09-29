@@ -1,179 +1,354 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy – Spesa Facile</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: #f5f9f6;
-      color: #1f2d27;
-      line-height: 1.7;
-      padding: 0 0 60px;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Informativa sulla privacy — Spesa Facile</title>
+<meta name="description" content="Informativa sulla privacy dell'applicazione Spesa Facile: nessun dato raccolto, nessun accesso a internet.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f1f6f3;
+    --surface: #ffffff;
+    --text: #10201a;
+    --text-soft: #4f6b60;
+    --text-dim: #7e948b;
+    --line: #e0ece6;
+    --brand: #0f8a5a;
+    --brand-soft: #e5f6ed;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c1512;
+      --surface: #141f1b;
+      --text: #e8f2ed;
+      --text-soft: #a8bfb5;
+      --text-dim: #7e948b;
+      --line: #223029;
+      --brand: #2cc287;
+      --brand-soft: #16302a;
     }
+  }
 
-    header {
-      background: linear-gradient(135deg, #34c98a, #1f9e6d);
-      padding: 40px 24px 36px;
-      color: white;
-      text-align: center;
-    }
+  * { box-sizing: border-box; }
 
-    header h1 {
-      font-size: 26px;
-      font-weight: 800;
-      margin-bottom: 4px;
-    }
+  body {
+    margin: 0;
+    padding: 0 16px 72px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
 
-    header p {
-      font-size: 14px;
-      opacity: 0.85;
-    }
+  .wrap { max-width: 720px; margin: 0 auto; }
 
-    .container {
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 36px 24px 0;
-    }
+  header {
+    padding: 48px 0 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 32px;
+  }
 
-    .card {
-      background: white;
-      border-radius: 18px;
-      padding: 28px 26px;
-      margin-bottom: 18px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-    }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
 
-    h2 {
-      font-size: 16px;
-      font-weight: 700;
-      color: #1f9e6d;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+  .brand-mark {
+    width: 46px; height: 46px; flex-shrink: 0;
+    border-radius: 14px;
+    background: var(--brand);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+  }
 
-    h2 .icon {
-      font-size: 18px;
-    }
+  .brand-name { font-size: 17px; font-weight: 700; letter-spacing: -.2px; }
+  .brand-sub { font-size: 13px; color: var(--text-dim); }
 
-    p {
-      font-size: 14.5px;
-      color: #3a4f45;
-      margin-bottom: 10px;
-    }
+  h1 { font-size: 30px; line-height: 1.2; letter-spacing: -.6px; margin: 0 0 10px; }
 
-    p:last-child { margin-bottom: 0; }
+  .updated { font-size: 13.5px; color: var(--text-dim); margin: 0; }
 
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 10px;
-    }
+  .lang-switch { display: flex; gap: 8px; margin-top: 24px; }
 
-    li {
-      font-size: 14.5px;
-      color: #3a4f45;
-      margin-bottom: 6px;
-    }
+  .lang-switch button {
+    padding: 8px 16px;
+    border: 1.5px solid var(--line);
+    border-radius: 99px;
+    background: var(--surface);
+    color: var(--text-soft);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
 
-    .highlight {
-      background: #e8f8f0;
-      border-left: 4px solid #2fb380;
-      border-radius: 0 10px 10px 0;
-      padding: 14px 16px;
-      margin: 10px 0;
-      font-size: 14.5px;
-      color: #1f6b48;
-      font-weight: 600;
-    }
+  .lang-switch button[aria-pressed="true"] {
+    border-color: var(--brand);
+    background: var(--brand-soft);
+    color: var(--brand);
+  }
 
-    .date-box {
-      text-align: center;
-      font-size: 13px;
-      color: #9fb3ac;
-      margin-top: 28px;
-    }
+  h2 {
+    font-size: 19px;
+    letter-spacing: -.3px;
+    margin: 36px 0 10px;
+    padding-top: 4px;
+  }
 
-    a { color: #1f9e6d; }
-  </style>
+  p { margin: 0 0 14px; color: var(--text-soft); }
+
+  ul { margin: 0 0 14px; padding-left: 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  strong { color: var(--text); font-weight: 650; }
+
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin: 24px 0 8px;
+  }
+
+  .callout p { margin: 0; color: var(--text); font-size: 16.5px; }
+
+  a { color: var(--brand); }
+
+  footer {
+    margin-top: 44px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 13.5px;
+    color: var(--text-dim);
+  }
+
+  [hidden] { display: none !important; }
+</style>
 </head>
 <body>
+<div class="wrap">
 
-<header>
-  <h1>🛒 Spesa Facile</h1>
-  <p>Privacy Policy</p>
-</header>
-
-<div class="container">
-
-  <div class="card">
-    <h2><span class="icon">📋</span> Introduzione</h2>
-    <p>La presente Privacy Policy descrive come l'applicazione <strong>Spesa Facile</strong> ("l'App") gestisce le informazioni degli utenti. Lo sviluppatore si impegna a proteggere la privacy degli utenti e a garantire la massima trasparenza sul trattamento dei dati.</p>
-    <p>Utilizzando l'App, l'utente accetta le pratiche descritte in questa Privacy Policy.</p>
-  </div>
-
-  <div class="card">
-    <h2><span class="icon">🔒</span> Dati raccolti</h2>
-    <div class="highlight">
-      Spesa Facile NON raccoglie, NON trasmette e NON condivide alcun dato personale degli utenti.
+  <header>
+    <div class="brand">
+      <div class="brand-mark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 4h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.3h9.2a1.5 1.5 0 0 0 1.5-1.2L21 8H6"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="9" cy="20" r="1.4" fill="currentColor"/>
+          <circle cx="17" cy="20" r="1.4" fill="currentColor"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-name">Spesa Facile</div>
+        <div class="brand-sub">QuantumPanda</div>
+      </div>
     </div>
-    <p>L'App funziona interamente in locale sul dispositivo dell'utente. Nello specifico:</p>
+
+    <h1 data-t="title"></h1>
+    <p class="updated" data-t="updated"></p>
+
+    <div class="lang-switch">
+      <button type="button" data-lang="it" aria-pressed="true">Italiano</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <!-- ===================== ITALIANO ===================== -->
+  <main id="it">
+
+    <div class="callout">
+      <p><strong>Spesa Facile non raccoglie alcun dato personale.</strong> L'applicazione
+      funziona interamente sul tuo dispositivo, non richiede alcun permesso e non ha
+      accesso a internet.</p>
+    </div>
+
+    <h2>1. Titolare del trattamento</h2>
+    <p>L'applicazione Spesa Facile è sviluppata e distribuita da <strong>QuantumPanda</strong>.
+    Per qualsiasi domanda relativa alla presente informativa puoi scrivere a
+    <a href="mailto:app.developer.davide@gmail.com">app.developer.davide@gmail.com</a>.</p>
+
+    <h2>2. Quali dati raccogliamo</h2>
+    <p><strong>Nessuno.</strong> L'applicazione non raccoglie, non trasmette e non
+    conserva su alcun server dati personali, identificatori del dispositivo,
+    dati di utilizzo o posizione. Non sono presenti account, registrazioni o
+    moduli di contatto.</p>
+
+    <h2>3. Dati che restano sul tuo dispositivo</h2>
+    <p>Per poter funzionare, l'applicazione salva alcune informazioni nella memoria
+    locale del telefono, accessibili soltanto all'applicazione stessa:</p>
     <ul>
-      <li>La lista della spesa e le preferenze vengono salvate <strong>esclusivamente sul dispositivo</strong> tramite la memoria locale del browser (localStorage)</li>
-      <li>Nessun dato viene inviato a server esterni</li>
-      <li>Nessun account è richiesto per utilizzare l'App</li>
-      <li>Nessuna informazione personale viene raccolta o memorizzata</li>
+      <li>i prodotti della tua lista della spesa, con quantità e stato;</li>
+      <li>la lingua scelta (italiano o inglese);</li>
+      <li>l'unità di misura selezionata;</li>
+      <li>quali categorie hai lasciato aperte o chiuse.</li>
     </ul>
-  </div>
+    <p>Queste informazioni non lasciano mai il dispositivo. Non vengono lette da noi
+    né da terze parti, e non esiste alcun server a cui potrebbero essere inviate.</p>
 
-  <div class="card">
-    <h2><span class="icon">🎤</span> Permesso Microfono</h2>
-    <p>L'App richiede l'accesso al microfono del dispositivo esclusivamente per la funzione di <strong>comando vocale</strong>, che consente all'utente di aggiungere prodotti alla lista della spesa tramite la propria voce.</p>
+    <h2>4. Permessi richiesti</h2>
+    <p>L'applicazione <strong>non dichiara alcun permesso Android</strong>, incluso il
+    permesso di accesso a internet. Si tratta di una caratteristica verificabile:
+    chiunque può esaminare il pacchetto dell'applicazione e constatare che nessuna
+    comunicazione di rete è tecnicamente possibile.</p>
+
+    <h2>5. Pubblicità e strumenti di analisi</h2>
+    <p>L'applicazione non contiene pubblicità, non utilizza strumenti di analisi o
+    statistiche, non impiega cookie e non include componenti software di terze
+    parti che raccolgano dati.</p>
+
+    <h2>6. Backup di Google</h2>
+    <p>Se hai attivato il backup automatico di Android, il sistema operativo può
+    includere i dati dell'applicazione nella copia di sicurezza associata al tuo
+    account Google. Si tratta di una funzione del sistema Android: la copia resta
+    all'interno del tuo account, sotto il tuo controllo, e non transita da nostri
+    server. Il trattamento è in quel caso disciplinato dall'informativa privacy di
+    Google. Puoi disattivare questa funzione dalle impostazioni del tuo dispositivo.</p>
+
+    <h2>7. Minori</h2>
+    <p>L'applicazione è adatta a qualsiasi età. Non raccogliendo alcun dato, non
+    raccoglie né può raccogliere dati riferibili a minori.</p>
+
+    <h2>8. I tuoi diritti</h2>
+    <p>Il Regolamento (UE) 2016/679 (GDPR) riconosce diritti di accesso, rettifica,
+    cancellazione, limitazione, opposizione e portabilità dei dati personali.
+    Poiché non effettuiamo alcun trattamento di dati personali, non disponiamo di
+    informazioni su cui esercitare tali diritti.</p>
+    <p>Mantieni comunque il pieno controllo dei dati salvati sul tuo dispositivo:</p>
     <ul>
-      <li>Il riconoscimento vocale viene elaborato direttamente dal sistema operativo del dispositivo (API Web Speech)</li>
-      <li>L'App non registra, non salva e non trasmette le registrazioni vocali</li>
-      <li>Il microfono viene attivato solo quando l'utente preme esplicitamente il pulsante apposito</li>
-      <li>L'utente può revocare il permesso in qualsiasi momento dalle impostazioni del dispositivo</li>
+      <li>dall'applicazione, tramite <strong>Impostazioni → Elimina tutti i dati</strong>,
+      puoi cancellare immediatamente lista e preferenze;</li>
+      <li>disinstallando l'applicazione, tutti i dati vengono rimossi con essa;</li>
+      <li>l'eventuale copia di backup si elimina dalle impostazioni del tuo account Google.</li>
     </ul>
-  </div>
 
-  <div class="card">
-    <h2><span class="icon">🍪</span> Cookie e tecnologie di tracciamento</h2>
-    <p>L'App <strong>non utilizza cookie</strong> né tecnologie di tracciamento di alcun tipo. Non vengono utilizzati strumenti di analytics, pubblicità o profilazione.</p>
-  </div>
+    <h2>9. Modifiche a questa informativa</h2>
+    <p>Eventuali aggiornamenti saranno pubblicati su questa pagina con una nuova data
+    di ultima modifica. Se una versione futura dell'applicazione dovesse introdurre
+    funzioni che comportano un trattamento di dati, l'informativa sarà aggiornata
+    prima del rilascio e ti sarà richiesto il consenso ove necessario.</p>
 
-  <div class="card">
-    <h2><span class="icon">👶</span> Minori</h2>
-    <p>L'App è adatta a tutte le età. Non raccogliendo alcun dato personale, non vi sono rischi particolari per i minori. L'App non è destinata a raccogliere consapevolmente informazioni da bambini di età inferiore ai 13 anni.</p>
-  </div>
+    <h2>10. Contatti</h2>
+    <p>Per domande su questa informativa:
+    <a href="mailto:app.developer.davide@gmail.com">app.developer.davide@gmail.com</a>.</p>
 
-  <div class="card">
-    <h2><span class="icon">🔗</span> Servizi di terze parti</h2>
-    <p>L'App non integra SDK di terze parti, librerie di analytics, reti pubblicitarie o servizi esterni che possano raccogliere dati degli utenti.</p>
-    <p>La funzione di riconoscimento vocale utilizza le API native del sistema operativo Android (Web Speech API), il cui utilizzo è soggetto alla Privacy Policy di Google, consultabile all'indirizzo: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
-  </div>
+  </main>
 
-  <div class="card">
-    <h2><span class="icon">📝</span> Modifiche alla Privacy Policy</h2>
-    <p>Lo sviluppatore si riserva il diritto di aggiornare questa Privacy Policy in qualsiasi momento. In caso di modifiche sostanziali, l'utente verrà informato tramite un aggiornamento dell'App sul Google Play Store.</p>
-    <p>Si raccomanda di consultare periodicamente questa pagina per verificare eventuali aggiornamenti.</p>
-  </div>
+  <!-- ===================== ENGLISH ===================== -->
+  <main id="en" hidden>
 
-  <div class="card">
-    <h2><span class="icon">✉️</span> Contatti</h2>
-    <p>Per qualsiasi domanda, dubbio o richiesta riguardante la presente Privacy Policy o il trattamento dei dati, è possibile contattare lo sviluppatore all'indirizzo email:</p>
-    <p><strong>app.developer.davide@gmail.com</strong></p>
-  </div>
+    <div class="callout">
+      <p><strong>Spesa Facile collects no personal data.</strong> The app runs entirely
+      on your device, requests no permissions and has no internet access.</p>
+    </div>
 
-  <div class="date-box">
-    Ultimo aggiornamento: 1 luglio 2026<br>
-    Questa Privacy Policy è stata redatta in conformità con il Regolamento Generale sulla Protezione dei Dati (GDPR – Regolamento UE 2016/679) e con le politiche di Google Play.
-  </div>
+    <h2>1. Data controller</h2>
+    <p>The Spesa Facile app is developed and published by <strong>QuantumPanda</strong>.
+    For any question about this policy you can write to
+    <a href="mailto:app.developer.davide@gmail.com">app.developer.davide@gmail.com</a>.</p>
+
+    <h2>2. What data we collect</h2>
+    <p><strong>None.</strong> The app does not collect, transmit or store on any server
+    personal data, device identifiers, usage data or location. There are no accounts,
+    no sign-up and no contact forms.</p>
+
+    <h2>3. Data that stays on your device</h2>
+    <p>To work, the app saves some information in your phone's local storage, accessible
+    only to the app itself:</p>
+    <ul>
+      <li>the products in your shopping list, with quantity and status;</li>
+      <li>the language you selected (Italian or English);</li>
+      <li>the unit of measurement you selected;</li>
+      <li>which categories you left expanded or collapsed.</li>
+    </ul>
+    <p>This information never leaves your device. It is not read by us or by any third
+    party, and there is no server it could be sent to.</p>
+
+    <h2>4. Permissions</h2>
+    <p>The app <strong>declares no Android permission</strong>, including the internet
+    permission. This is verifiable: anyone can inspect the application package and
+    confirm that no network communication is technically possible.</p>
+
+    <h2>5. Advertising and analytics</h2>
+    <p>The app contains no advertising, uses no analytics or statistics tools, sets no
+    cookies and includes no third-party software components that collect data.</p>
+
+    <h2>6. Google backup</h2>
+    <p>If you have enabled Android automatic backup, the operating system may include the
+    app's data in the backup tied to your Google account. This is an Android system
+    feature: the copy stays inside your own account, under your control, and never
+    passes through our servers. In that case the processing is governed by Google's
+    own privacy policy. You can turn this feature off in your device settings.</p>
+
+    <h2>7. Children</h2>
+    <p>The app is suitable for all ages. Since it collects no data at all, it neither
+    collects nor can collect data relating to children.</p>
+
+    <h2>8. Your rights</h2>
+    <p>Regulation (EU) 2016/679 (GDPR) grants rights of access, rectification, erasure,
+    restriction, objection and data portability. As we carry out no processing of
+    personal data, we hold no information on which those rights could be exercised.</p>
+    <p>You nonetheless keep full control of the data stored on your device:</p>
+    <ul>
+      <li>in the app, via <strong>Settings → Delete all data</strong>, you can erase your
+      list and preferences immediately;</li>
+      <li>uninstalling the app removes all data with it;</li>
+      <li>any backup copy can be deleted from your Google account settings.</li>
+    </ul>
+
+    <h2>9. Changes to this policy</h2>
+    <p>Any update will be published on this page with a new last-modified date. Should a
+    future version of the app introduce features that involve processing personal data,
+    this policy will be updated before release and your consent will be requested where
+    required.</p>
+
+    <h2>10. Contact</h2>
+    <p>For questions about this policy:
+    <a href="mailto:app.developer.davide@gmail.com">app.developer.davide@gmail.com</a>.</p>
+
+  </main>
+
+  <footer>
+    <span data-t="footer"></span>
+  </footer>
 
 </div>
+
+<script>
+  var STRINGS = {
+    it: {
+      title: 'Informativa sulla privacy',
+      updated: 'Ultimo aggiornamento: 29 settembre 2026',
+      footer: 'Spesa Facile — QuantumPanda. Applicazione senza raccolta di dati.'
+    },
+    en: {
+      title: 'Privacy Policy',
+      updated: 'Last updated: 29 September 2026',
+      footer: 'Spesa Facile — QuantumPanda. A no-data-collection app.'
+    }
+  };
+
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.getElementById('it').hidden = (lang !== 'it');
+    document.getElementById('en').hidden = (lang !== 'en');
+    var s = STRINGS[lang];
+    document.querySelectorAll('[data-t]').forEach(function (el) {
+      el.textContent = s[el.getAttribute('data-t')];
+    });
+    document.querySelectorAll('[data-lang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
+    });
+  }
+
+  document.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+
+  // Si apre nella lingua del browser, con l'italiano come impostazione predefinita.
+  setLang((navigator.language || 'it').toLowerCase().indexOf('it') === 0 ? 'it' : 'en');
+</script>
+
 </body>
 </html>
